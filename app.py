@@ -38,10 +38,6 @@ def upload_image():
         file_url = None
     return render_template('daddy.html', form = form, file_url = file_url)
 
-# @app.route('/')
-# def home():
-#     return render_template('index.html', title='Home Page')
-
 @app.route("/about")
 def about():
     return "This is the about page"

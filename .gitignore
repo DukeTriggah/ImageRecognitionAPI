@@ -1,0 +1,5 @@
+# Ignore everything in uploads/
+uploads/*
+
+# But keep this file so folder exists
+!uploads/.gitkeep
